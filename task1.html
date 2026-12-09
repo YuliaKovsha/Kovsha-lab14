@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР14 - Завдання 1 (Bootstrap Grid)</title>
+    <!-- Підключаємо Bootstrap через CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .box {
+            border: 1px solid #ccc;
+            padding: 20px;
+            text-align: center;
+            background-color: #f8f9fa;
+            min-height: 100px;
+        }
+        /* Робимо так, щоб блоки заповнювали екран (flex) */
+        body, html { height: 100%; }
+        .wrapper {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-row { flex: 1; } /* Центральна частина розтягується */
+    </style>
+</head>
+<body>
+
+<div class="wrapper container-fluid p-0">
+    <!-- Шапка -->
+    <div class="row g-0">
+        <div class="col-12 col-md-6 box bg-light">Ліва частина шапки</div>
+        <div class="col-12 col-md-6 box bg-white">Права частина шапки</div>
+    </div>
+
+    <!-- Центральна частина -->
+    <div class="row g-0 main-row">
+        <!-- Ліве меню: на великих екранах 2 колонки, на середніх 3, на малих 12 -->
+        <div class="col-12 col-md-3 col-lg-2 box bg-light">Ліве меню</div>
+
+        <!-- Контент: займає залишок місця -->
+        <div class="col-12 col-md-6 col-lg-8 box bg-white">Контент</div>
+
+        <!-- Праве меню -->
+        <div class="col-12 col-md-3 col-lg-2 box bg-light">Праве меню</div>
+    </div>
+
+    <!-- Підвал -->
+    <div class="row g-0">
+        <div class="col-12 col-md-6 box bg-light">Ліва частина підвалу</div>
+        <div class="col-12 col-md-6 box bg-white">Права частина підвалу</div>
+    </div>
+</div>
+
+</body>
+</html>
